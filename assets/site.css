@@ -517,6 +517,9 @@ th { font-family: var(--font-display); font-weight: 700; border-bottom: 2px soli
 td { border-bottom: 1px solid var(--rule); }
 tbody tr:nth-child(even) { background: var(--panel-tint); }
 
+/* Bigger tap area for phone and text links in crisis support, without moving the text */
+.tap-lg { display: inline-block; padding: 0.6rem 0.4rem; margin: -0.6rem -0.4rem; }
+
 .crisis-banner {
 	background: var(--panel-tint);
 	border-radius: 14px;
