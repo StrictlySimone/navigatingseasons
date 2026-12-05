@@ -11,7 +11,7 @@ import xml.dom.minidom as minidom
 ROOT = os.getcwd()
 BASE = "https://" + open("CNAME").read().strip()
 REQUIRE_ROBOTS = False  # Fran's pages rely on the default (index); only 404 and thank-you carry noindex
-HOME_AS_SLASH = False   # this site links to index.html; its canonical URLs are already correct
+HOME_AS_SLASH = True    # home links use / to match the canonical URL
 SKIP_DIRS = {".git", ".agents", ".claude", "node_modules", "anti-slop"}
 problems = []
 
