@@ -79,6 +79,19 @@
 					closeMenu();
 				}
 			});
+			var dropdown = navLinks.querySelector(".nav-dropdown details");
+			if (dropdown) {
+				document.addEventListener("click", function (event) {
+					if (!dropdown.contains(event.target)) {
+						dropdown.removeAttribute("open");
+					}
+				});
+				document.addEventListener("keydown", function (event) {
+					if (event.key === "Escape") {
+						dropdown.removeAttribute("open");
+					}
+				});
+			}
 			window.addEventListener("resize", function () {
 				if (window.innerWidth > 1180) {
 					closeMenu();
