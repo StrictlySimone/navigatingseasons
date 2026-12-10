@@ -420,6 +420,21 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	height: auto;
 	max-width: 100%;
 }
+/* Keep the portrait true to life. Browsers that force a dark page (Android
+   Chrome, Samsung Internet) are told to leave it alone, and where the device
+   inverts colours (iOS Smart Invert) the photo is inverted back so it looks
+   normal. The page around it still follows light or dark mode. */
+.portrait-photo {
+	color-scheme: only light;
+	forced-color-adjust: none;
+	filter: none;
+	mix-blend-mode: normal;
+	opacity: 1;
+}
+@media (inverted-colors: inverted) {
+	.portrait-photo { filter: invert(1); }
+}
+
 /* When the portrait drops below the text (narrow screens), show a small one
    above the heading instead, so the photo is not buried at the bottom. */
 @media (max-width: 899px) {
@@ -633,6 +648,11 @@ html[data-theme="dark"] .faq-group-title { color: var(--accent); }
 	border-top: 1px solid var(--rule);
 	padding: 2rem 0;
 	margin-top: 2rem;
+}
+/* On phones, leave extra room at the very end so the last lines can scroll
+   clear of the browser's bottom bar, floating controls and home indicator. */
+@media (max-width: 899px) {
+	.site-footer { padding-bottom: calc(2rem + 4.5rem + env(safe-area-inset-bottom, 0px)); }
 }
 .site-footer .wrap {
 	display: flex;
