@@ -602,8 +602,8 @@ html[data-theme="dark"] .crisis-banner strong { color: var(--accent); }
 	box-shadow: var(--shadow);
 }
 
-.contact-methods { display: flex; flex-direction: column; gap: 16px; margin: 1.5rem 0; font-size: 0.98rem; }
-.contact-methods a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
+.contact-methods { display: flex; flex-direction: column; gap: 4px; margin: 1.5rem 0; font-size: 0.98rem; }
+.contact-methods a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ink); text-decoration: none; }
 .contact-methods a:hover { color: var(--ink); }
 .contact-methods svg { flex: none; }
 
