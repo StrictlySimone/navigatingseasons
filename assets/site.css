@@ -395,7 +395,6 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	max-width: 40em;
 }
 .hero-service-heading { font-size: 1.25rem; margin: 1.5rem 0 0.35rem; }
-.hero-quiet-link { margin: -0.25rem 0 0; }
 .hero-supervision p { margin: 0 0 0.75rem; }
 
 .hero-portrait {
@@ -618,8 +617,8 @@ html[data-theme="dark"] .crisis-banner strong { color: var(--accent-strong); }
 	box-shadow: var(--shadow);
 }
 
-.contact-methods { display: flex; flex-direction: column; gap: 16px; margin: 1.5rem 0; font-size: 0.98rem; }
-.contact-methods a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
+.contact-methods { display: flex; flex-direction: column; gap: 4px; margin: 1.5rem 0; font-size: 0.98rem; }
+.contact-methods a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ink); text-decoration: none; }
 .contact-methods a:hover { color: var(--ink); }
 .contact-methods svg { flex: none; }
 
@@ -681,6 +680,8 @@ html[data-theme="dark"] .footer-links a.crisis { color: var(--accent-strong); }
    Only colour accents change per season; the words (e.g. "Autumn 2026")
    always carry the meaning. */
 
+.season-art { display: flex; gap: 20px; margin: 0 0 1.5rem; }
+.season-art svg { color: var(--season); }
 .season-autumn { --season: var(--autumn); --season-line: var(--autumn-line); }
 .season-winter { --season: var(--winter); --season-line: var(--winter-line); }
 .season-spring { --season: var(--spring); --season-line: var(--spring-line); }
