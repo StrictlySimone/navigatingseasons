@@ -5,3 +5,4 @@ exclude:
   - README.md
   - skills-lock.json
   - scripts
+  - anti-slop
