@@ -36,6 +36,11 @@ supervisor. Some have sight loss. So the site is calm, plain and easy to read be
 - **Season colours** (autumn, winter, spring, summer) belong to the Navigating Counselling
   articles only, and the season is always written in words too.
 
+- **Easy to read with low vision comes first:** text contrast of at least 7:1, 18px for reading, links
+  underlined, and nothing lost at 200% text or 400% zoom.
+- **Lists of facts** (qualifications, reasons to come to counselling) have a line above each one, with no
+  boxes or dots (`.list-grid`).
+
 ## Things that make a site look machine-made
 
 Avoid these. Each one is fine only with a reason that belongs to this practice.
