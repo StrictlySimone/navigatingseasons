@@ -545,32 +545,7 @@ a.tag:hover { color: var(--ink); text-decoration-color: var(--accent-strong); }
 .callout > .callout-fee { flex: 0 1 200px; }
 .callout-fee .fee-figure { font-size: 2.4rem; }
 
-.list-grid {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 12px;
-}
-@media (max-width: 760px) { .list-grid { grid-template-columns: 1fr; } }
-.list-grid li {
-	background: var(--panel-tint);
-	border-radius: 14px;
-	padding: 16px 16px 16px 40px;
-	position: relative;
-	border: 1px solid var(--rule);
-}
-.list-grid li::before {
-	content: "";
-	position: absolute;
-	left: 16px;
-	top: 20px;
-	width: 8px;
-	height: 8px;
-	border-radius: 50%;
-	background: var(--accent);
-}
+.spaced-list li { margin-bottom: 0.75em; }
 
 /* ---- Tables (crisis support) ------------------------------------------------- */
 
