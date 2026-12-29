@@ -397,7 +397,6 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	max-width: 40em;
 }
 .hero-service-heading { font-size: 1.25rem; margin: 1.5rem 0 0.35rem; }
-.hero-quiet-link { margin: -0.25rem 0 0; }
 .hero-supervision p { margin: 0 0 0.75rem; }
 
 .hero-portrait {
@@ -545,32 +544,7 @@ a.tag:hover { color: var(--ink); text-decoration-color: var(--accent-strong); }
 .callout > .callout-fee { flex: 0 1 200px; }
 .callout-fee .fee-figure { font-size: 2.4rem; }
 
-.list-grid {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 12px;
-}
-@media (max-width: 760px) { .list-grid { grid-template-columns: 1fr; } }
-.list-grid li {
-	background: var(--panel-tint);
-	border-radius: 14px;
-	padding: 16px 16px 16px 40px;
-	position: relative;
-	border: 1px solid var(--rule);
-}
-.list-grid li::before {
-	content: "";
-	position: absolute;
-	left: 16px;
-	top: 20px;
-	width: 8px;
-	height: 8px;
-	border-radius: 50%;
-	background: var(--accent);
-}
+.spaced-list li { margin-bottom: 0.75em; }
 
 /* ---- Tables (crisis support) ------------------------------------------------- */
 
@@ -627,8 +601,8 @@ html[data-theme="dark"] .crisis-banner strong { color: var(--accent); }
 	box-shadow: var(--shadow);
 }
 
-.contact-methods { display: flex; flex-direction: column; gap: 16px; margin: 1.5rem 0; font-size: 0.98rem; }
-.contact-methods a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
+.contact-methods { display: flex; flex-direction: column; gap: 4px; margin: 1.5rem 0; font-size: 0.98rem; }
+.contact-methods a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ink); text-decoration: none; }
 .contact-methods a:hover { color: var(--ink); }
 .contact-methods svg { flex: none; }
 
