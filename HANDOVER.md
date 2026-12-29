@@ -38,10 +38,10 @@ goes out of date.
   go straight back to the person who wrote in — no extra steps.
 - **Accessibility was a priority throughout, not an afterthought.** Every
   page has a skip-to-content link, a visible focus outline on anything you
-  can tab to, real heading structure, and color contrast checked against
+  can tab to, real heading structure, and colour contrast checked against
   WCAG AA (the standard screen readers and low-vision users rely on) —
   actually measured, not eyeballed. Every image has real alt text. Nothing
-  on the site is conveyed by color alone.
+  on the site is conveyed by colour alone.
 - **No address is published anywhere on the site** — only a phone number,
   email, a Google Business Profile link, and your LinkedIn.
 - **Crisis Support page** has current, correct helpline numbers — Samaritans,
@@ -122,8 +122,8 @@ here is the text." It should:
    description, canonical/og:url, season label, heart, body and sign-off
    heart. Use the article text exactly as supplied: no rewriting.
 2. Change `season-autumn` to the new season's class.
-3. Add a card for it at the top of the list on `articles.html`.
-   Also swap the Autumn card on the home page (`index.html`, "Articles"
+3. Add it at the top of the list on `articles.html`.
+   Also swap the Autumn article on the home page (`index.html`, "Articles"
    section) for the new one, so the home page always shows the latest.
 4. Add previous/next links between the articles, in place of the
    "Previous/next" comment on each article page:

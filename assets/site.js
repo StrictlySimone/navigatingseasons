@@ -20,7 +20,7 @@
 		}
 		var themeColor = document.getElementById("theme-color-meta");
 		if (themeColor) {
-			themeColor.setAttribute("content", theme === "dark" ? "#171D14" : "#6C7C59");
+			themeColor.setAttribute("content", theme === "dark" ? "#22371C" : "#23391D");
 		}
 	}
 
