@@ -261,7 +261,7 @@ main { display: block; }
 	gap: 8px;
 	background: transparent;
 	border: 1px solid var(--rule);
-	border-radius: 999px;
+	border-radius: 8px;
 	min-height: 44px;
 	padding: 0 16px;
 	font-family: var(--font-body);
@@ -340,7 +340,7 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	font-size: 0.95rem;
 	text-decoration: none;
 	padding: 12px 24px;
-	border-radius: 999px;
+	border-radius: 8px;
 	border: none;
 	cursor: pointer;
 }
@@ -361,12 +361,12 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 .btn-quiet {
 	background: none;
 	color: var(--ink) !important;
-	border-bottom: 1px solid var(--rule);
+	text-underline-offset: 4px;
 	border-radius: 0;
 	padding: 0 0 2px;
 	font-weight: 500;
 }
-.btn-quiet:hover { color: var(--ink) !important; border-color: var(--accent); }
+.btn-quiet:hover { color: var(--ink) !important; text-decoration-thickness: 2px; }
 
 /* Invisible padding so the tap area is 44px tall without moving the
    underline. Also used for the footer credit link. */
@@ -462,7 +462,7 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	letter-spacing: 0.03em;
 	padding: 8px 12px;
 	border: 1px solid var(--rule);
-	border-radius: 999px;
+	border-radius: 8px;
 	background: var(--panel-tint);
 	color: var(--ink-soft);
 }
