@@ -43,6 +43,18 @@ def url_for(page):
     return SITE if page == "index.html" else SITE + page
 
 
+def history_is_cut_short():
+    """Some Claude Code sessions download only the latest commit. Every page then looks
+    as if it changed on that day, so commit dates can't be trusted."""
+    try:
+        return subprocess.run(
+            ["git", "rev-parse", "--is-shallow-repository"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.strip() == "true"
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return False
+
+
 def last_changed(page):
     """Date the page last changed: today if it has uncommitted edits,
     otherwise the date of the last commit that touched it."""
@@ -54,6 +66,8 @@ def last_changed(page):
         ).stdout.strip()
         if dirty:
             return today
+        if CUT_SHORT:
+            return None
         committed = subprocess.run(
             ["git", "log", "-1", "--format=%as", "--", page],
             cwd=ROOT, capture_output=True, text=True, check=True,
@@ -61,6 +75,9 @@ def last_changed(page):
         return committed or today
     except (subprocess.CalledProcessError, FileNotFoundError):
         return None
+
+
+CUT_SHORT = history_is_cut_short()
 
 
 def json_ld_blocks(html, page):
@@ -164,6 +181,12 @@ def main():
                     f"{page}: a seasonal notice ended on {end} and is now always hidden. "
                     f"Remove it, or update its dates and wording for this year."
                 )
+
+    if CUT_SHORT:
+        warnings.append(
+            "only part of the site's history is downloaded, so sitemap dates were checked only for "
+            "pages you have just edited. For a full check, run: git fetch --unshallow"
+        )
 
     for w in warnings:
         print(f"warning: {w}")

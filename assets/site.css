@@ -384,7 +384,7 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	padding-bottom: 2.5rem;
 	display: flex;
 	gap: 4rem;
-	align-items: center;
+	align-items: flex-start;
 	flex-wrap: wrap;
 }
 .hero-copy { flex: 1 1 460px; }
@@ -404,8 +404,7 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	position: relative;
 	flex: 0 1 300px;
 	display: flex;
-	justify-content: center;
-	padding: 1rem;
+	justify-content: flex-end;
 }
 .hero-portrait::before {
 	content: "";
@@ -416,7 +415,7 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 }
 .hero-portrait img {
 	position: relative;
-	width: 260px;
+	width: 300px;
 	height: auto;
 	max-width: 100%;
 }

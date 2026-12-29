@@ -5,6 +5,29 @@ how the site is built and `HANDOVER.md` for how content changes are made
 (adding articles in particular). Fran isn't a developer: explain changes in
 plain words.
 
+## Every time something is added or changed
+
+Fran should never have to ask for any of this. Do it as part of the job, whatever she asks for,
+then tell her in one or two plain sentences what you did.
+
+1. **Design.** Read `DESIGN.md` first and follow it. Reuse what other pages already have.
+2. **Words.** Use Fran's text as she gave it. Suggest changes separately, and wait for a yes.
+3. **Search engines.** On the page: its own title and description, canonical address, `og:*` and
+   `twitter:*` tags, one `<h1>`, headings in order, and structured data (JSON-LD) that matches
+   what the page says. Details are under "SEO basics on every page".
+4. **AI tools.** Update `llms.txt` if the page is new or its facts changed.
+5. **Sitemap.** Run `python3 scripts/check_site.py --fix`. It adds new pages and updates dates.
+6. **Links.** A new page needs a way in: a link from the page people would look on first. Ask
+   before adding it to the main menu.
+7. **Look at it.** Open every changed page at 320, 390, 768 and 1280 pixels wide, in light and
+   dark mode. Nothing cut off, nothing overlapping, no sideways scrolling, and pictures level with
+   their text. The `run-navigatingseasons` skill does this.
+8. **Accessibility.** `alt` text on pictures, everything works with the keyboard, and text stays
+   readable when zoomed to 200%.
+9. **Run the three checks** in the next section and fix what they report.
+10. **Show Fran before it goes live.** Pushing to `main` publishes the site. Describe the change
+    and wait for her yes.
+
 ## Before every commit
 
 Run:
@@ -16,8 +39,8 @@ python3 scripts/check_site.py --fix
 This updates the `<lastmod>` dates in `sitemap.xml` for any page you
 changed, and adds new pages to it. It also checks that every public page is
 in `llms.txt`, that articles have structured data, and that seasonal
-notices have sensible dates. Also run `python3 scripts/check_head.py`, which checks titles, descriptions, canonical URLs, one `<h1>` per page, `alt` text, links and the sitemap. Fix anything either reports, then commit
-`sitemap.xml` with the change. The same check runs on GitHub
+notices have sensible dates. Also run `python3 scripts/check_head.py`, which checks titles, descriptions, canonical URLs, one `<h1>` per page, `alt` text, links and the sitemap, and `python3 scripts/check_design.py`, which checks that every page shares the same design, menu and footer and that the colours stay readable. Fix anything they report, then commit
+`sitemap.xml` with the change. The same checks run on GitHub
 (`.github/workflows/check-site.yml`) after every push.
 
 ## Keep llms.txt in step with the site
