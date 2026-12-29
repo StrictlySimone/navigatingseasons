@@ -664,6 +664,8 @@ html[data-theme="dark"] .footer-links a.crisis { color: var(--accent); }
    Only colour accents change per season; the words (e.g. "Autumn 2026")
    always carry the meaning. */
 
+.season-art { display: flex; gap: 20px; margin: 0 0 1.5rem; }
+.season-art svg { color: var(--season); }
 .season-autumn { --season: var(--autumn); --season-line: var(--autumn-line); }
 .season-winter { --season: var(--winter); --season-line: var(--winter-line); }
 .season-spring { --season: var(--spring); --season-line: var(--spring-line); }
