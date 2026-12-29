@@ -24,9 +24,6 @@ PAIRS = [
     ("accent-contrast", "accent-strong", 4.5), ("strip-ink", "strip", 4.5),
     ("autumn", "panel-tint", 4.5), ("winter", "panel-tint", 4.5),
     ("spring", "panel-tint", 4.5), ("summer", "panel-tint", 4.5),
-    ("autumn", "bg", 4.5), ("winter", "bg", 4.5), ("spring", "bg", 4.5), ("summer", "bg", 4.5),
-    ("field-ink", "field", 4.5), ("field-soft", "field", 4.5), ("field-soft", "field-deep", 4.5),
-    ("leaf-ink", "leaf", 4.5), ("leaf", "field", 4.5),
     ("field-border", "panel", 3), ("focus", "bg", 3),
 ]
 

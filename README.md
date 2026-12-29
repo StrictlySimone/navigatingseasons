@@ -43,8 +43,8 @@ Static HTML/CSS, no build step, no framework. Hosted on GitHub Pages.
 
 ## Design system
 
-Typefaces: **Commissioner** (everything) and **Lora** (the name beside the compass only), via
-Google Fonts. All colours are CSS custom properties in
+Typefaces: **Lora** (headings), **Karla** (body), **IBM Plex Mono** (small
+labels), via Google Fonts. All colors are CSS custom properties in
 `assets/site.css`, redefined under `html[data-theme="dark"]`. The site opens
 in the visitor's device preference (`prefers-color-scheme`, light if unset),
 with a toggle that remembers the visitor's choice. The inline theme script in
