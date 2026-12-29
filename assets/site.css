@@ -406,13 +406,6 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	display: flex;
 	justify-content: flex-end;
 }
-.hero-portrait::before {
-	content: "";
-	position: absolute;
-	inset: 6% 10%;
-	background: var(--sage);
-	border-radius: 42% 58% 63% 37% / 45% 41% 59% 55%;
-}
 .hero-portrait img {
 	position: relative;
 	width: 300px;
@@ -429,6 +422,10 @@ html[data-theme="light"] #theme-toggle .icon-moon { display: none; }
 	filter: none;
 	mix-blend-mode: normal;
 	opacity: 1;
+	/* The picture file stops partway through Fran's hair. A round frame that touches
+	   the edges makes that look like a normal portrait, not a cut-off one. */
+	border-radius: 50%;
+	background: #6C7C59;
 }
 @media (inverted-colors: inverted) {
 	.portrait-photo { filter: invert(1); }

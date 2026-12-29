@@ -27,7 +27,8 @@ supervisor. Some have sight loss. So the site is calm, plain and easy to read be
   form boxes. Meaning never depends on colour alone.
 - **Buttons and links in a menu are at least 44 pixels tall.** Keyboard focus is always visible.
 - **Nothing moves by itself.** Any small movement stops when someone's device asks for less.
-- **Photos of Fran are never recoloured or altered.** The `portrait-photo` class protects them.
+- **Photos of Fran are never recoloured or altered.** The `portrait-photo` class protects them, and
+  puts them in a round frame because the file stops partway through her hair.
 - **Season colours** (autumn, winter, spring, summer) belong to the Navigating Counselling
   articles only, and the season is always written in words too.
 
