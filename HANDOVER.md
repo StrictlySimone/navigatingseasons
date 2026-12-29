@@ -62,6 +62,19 @@ Claude Code will make the edit, show you what changed, and — once you're
 happy — commit and push it, which is what actually publishes it to the
 live site (usually within a minute or two).
 
+**You don't need to mention the technical side.** Whenever you ask for a
+change, Claude Code also takes care of these, because the project tells it to:
+
+- the page matches the rest of the site (the rules are in `DESIGN.md`)
+- the title and description that Google shows
+- the sitemap, which is the list of pages Google reads
+- `llms.txt`, the summary that AI tools such as ChatGPT read
+- descriptions of pictures for people who can't see them
+- how it looks on a phone, a tablet and a computer, in light and dark mode
+
+Your words are used exactly as you write them. If Claude Code thinks
+something would read better another way, it asks you first.
+
 **Before any change goes live, you can always ask Claude Code to describe
 the change in plain words first**, e.g. "tell me what you're about to
 change before you do it."
@@ -109,8 +122,8 @@ here is the text." It should:
    description, canonical/og:url, season label, heart, body and sign-off
    heart. Use the article text exactly as supplied: no rewriting.
 2. Change `season-autumn` to the new season's class.
-3. Add a card for it at the top of the list on `articles.html`.
-   Also swap the Autumn card on the home page (`index.html`, "Articles"
+3. Add it at the top of the list on `articles.html`.
+   Also swap the Autumn article on the home page (`index.html`, "Articles"
    section) for the new one, so the home page always shows the latest.
 4. Add previous/next links between the articles, in place of the
    "Previous/next" comment on each article page:

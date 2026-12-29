@@ -1,7 +1,7 @@
 name: Check site
 
-# Checks sitemap.xml, llms.txt, structured data and seasonal notices on every
-# change. If it fails, the log says what to fix in plain English. Most
+# Checks sitemap.xml, llms.txt, structured data, seasonal notices, page headers
+# and the shared design on every change. If it fails, the log says what to fix in plain English. Most
 # problems are fixed by running: python3 scripts/check_site.py --fix
 
 on:
@@ -22,3 +22,4 @@ jobs:
           fetch-depth: 0 # full history, to know when each page last changed
       - run: python3 scripts/check_site.py
       - run: python3 scripts/check_head.py
+      - run: python3 scripts/check_design.py

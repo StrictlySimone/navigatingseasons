@@ -30,10 +30,13 @@ CNAME                     Custom domain config for GitHub Pages
 robots.txt, sitemap.xml   Search engine crawl rules and page list
 llms.txt                  Plain-text summary of the practice for AI tools
 CLAUDE.md                 Standing instructions for Claude Code sessions
+DESIGN.md                 Design rules every page follows
 scripts/
   check_site.py           Checks sitemap/llms.txt/structured data (--fix updates sitemap dates)
+  check_head.py           Checks titles, descriptions, links, headings and alt text
+  check_design.py         Checks pages follow DESIGN.md and colours stay readable
   seasonal_reminders.py   Opens seasonal reminder issues from .github/seasonal-calendar.json
-.github/workflows/        Runs the two scripts above on GitHub
+.github/workflows/        Runs the scripts above on GitHub
 ```
 
 Static HTML/CSS, no build step, no framework. Hosted on GitHub Pages.
