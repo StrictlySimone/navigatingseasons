@@ -100,3 +100,19 @@
 		}
 	});
 })();
+(function () {
+	"use strict";
+
+	// A browser counts spaces as an answer, so a required box holding nothing else is refused here.
+	document.querySelectorAll("form [required]").forEach(function (box) {
+		if (!box.matches("textarea, input[type='text']")) {
+			return;
+		}
+		function check() {
+			var onlySpaces = box.value !== "" && box.value.trim() === "";
+			box.setCustomValidity(onlySpaces ? "Please fill in this box. It only has spaces in it." : "");
+		}
+		box.addEventListener("input", check);
+		check();
+	});
+})();
