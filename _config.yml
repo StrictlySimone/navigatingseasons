@@ -4,7 +4,6 @@ exclude:
   - DESIGN.md
   - HANDOVER.md
   - README.md
-  - WORK-LOG.md
   - skills-lock.json
   - scripts
   - anti-slop

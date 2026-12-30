@@ -9,12 +9,6 @@ this folder (or point it at this repository) and say something like:
 "Read HANDOVER.md and explain it to me" or "Read HANDOVER.md, then help me
 update my fees." Claude Code can read this file directly and act on it.
 
-## Questions waiting for you
-
-When you start a new chat, Claude Code will show you any questions that are waiting. They are kept
-in `WORK-LOG.md`. Answer them in your own words, and Claude Code will make the changes and show you
-before anything goes live. If it doesn't show them, say "Read WORK-LOG.md and ask me the questions."
-
 ## What's live right now
 
 The site is finished and published at:
