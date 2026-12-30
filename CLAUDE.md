@@ -5,6 +5,25 @@ how the site is built and `HANDOVER.md` for how content changes are made
 (adding articles in particular). Fran isn't a developer: explain changes in
 plain words.
 
+## At the start of every new chat
+
+Read `WORK-LOG.md` before your first reply. If "Questions for Fran" has any unticked questions:
+
+1. In your first reply, tell Fran that there are questions waiting for her and that she should
+   answer them so the website can be updated. List the unticked ones in plain words. She can answer
+   all at once, one at a time, or say "skip".
+   If she came with something else to do, do that too: urgent things first, such as a wrong
+   helpline number.
+2. If it is Simone and not Fran, say which questions are still waiting. Simone can pass on Fran's
+   answers, but don't guess an answer or take one as Fran's unless Simone says it is.
+3. When a question is answered, make the change listed in the work log, following the rules below.
+   Show Fran, and wait for her yes before pushing to `main`.
+4. Once it is live, tick the question and add a dated line under "Done". If she skips one, tick it
+   and write "skipped", so that she isn't asked again.
+
+This repository is public. Record only that a question was answered and what changed on the site.
+Never write private answers there, such as "no" to insurance or DBS, or anything about a client.
+
 ## Every time something is added or changed
 
 Fran should never have to ask for any of this. Do it as part of the job, whatever she asks for,
@@ -105,7 +124,7 @@ ages 16+, UK-wide.
 - **Content:** one `<h1>` per page, headings in order, descriptive `alt` text on content images (empty `alt` on decorative ones), and descriptive link text.
 - **JSON-LD** matches the visible page, with ISO 8601 dates.
 - **`robots.txt`** keeps pointing at `https://navigatingseasons.co.uk/sitemap.xml`.
-- **Repo-only files** (`CLAUDE.md`, `HANDOVER.md`, `README.md`, `scripts/`, `.github/`, skills folders) must not be published. List them in `_config.yml` `exclude`.
+- **Repo-only files** (`CLAUDE.md`, `HANDOVER.md`, `WORK-LOG.md`, `README.md`, `scripts/`, `.github/`, skills folders) must not be published. List them in `_config.yml` `exclude`.
 - **Only say what is true today:** do not mention social accounts, services, availability or fees that Fran has not confirmed.
 
 ## Facts not to change without checking
