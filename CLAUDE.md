@@ -88,21 +88,16 @@ Follow the steps in `HANDOVER.md`, and also:
 
 ## Seasonal notices (Christmas closure and similar)
 
-Time-limited notices are written into the page with `hidden`,
-`data-show-from` and `data-show-until` (YYYY-MM-DD, inclusive), for example:
+Notices are written into the page with `hidden`, and `assets/site.js`
+shows them on the right days:
 
-```html
-<aside class="crisis-banner seasonal-notice" data-show-from="2026-11-16" data-show-until="2027-01-03" hidden>
-	<strong>Christmas and New Year</strong>
-	...
-</aside>
-```
-
-`assets/site.js` shows them only between those dates, so they switch on
-and off without anyone editing the page. Don't guess dates: confirm closure
-dates with Fran or Simone. When dates change, update every page carrying
-the notice (contact, services-and-fees, crisis-support) and the matching
-note in `llms.txt`.
+- The home page greetings come back every year: `data-show-from="12-24"`
+  and `data-show-until="12-31"` (MM-DD). Use YYYY-MM-DD for one year only.
+- The closing and reopening dates are in one place, `CLOSURE` in
+  `assets/site.js`. It fills in every `data-closure` date and shows every
+  `data-closure-only` notice (home, contact, services-and-fees,
+  crisis-support). Last year's dates never show. Don't guess the dates:
+  confirm them with Fran or Simone, then update the note in `llms.txt`.
 
 ## Seasonal reminders
 

@@ -47,13 +47,39 @@
 			node.textContent = year;
 		});
 
-		// Seasonal notices (e.g. Christmas closure) are in the HTML with the
-		// `hidden` attribute and only appear between data-show-from and
-		// data-show-until (YYYY-MM-DD, inclusive, visitor's local date), so
-		// they switch themselves on and off without anyone editing the page.
-		var today = year + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+		var two = function (n) { return ("0" + n).slice(-2); };
+		var today = year + "-" + two(now.getMonth() + 1) + "-" + two(now.getDate());
+
+		// Christmas closure. Details only show from 16 November until the day
+		// before "back", so last year's dates can never appear. Each autumn,
+		// set these two dates once Fran has confirmed them.
+		var CLOSURE = { last: "2026-12-24", back: "2027-01-04" };
+		if (today >= CLOSURE.last.slice(0, 4) + "-11-16" && today < CLOSURE.back) {
+			var inWords = function (iso, withYear) {
+				var p = iso.split("-");
+				var d = new Date(p[0], p[1] - 1, p[2]);
+				return ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][d.getDay()] + " " + d.getDate() + " " +
+					["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][d.getMonth()] +
+					(withYear ? " " + p[0] : "");
+			};
+			document.querySelectorAll("[data-closure]").forEach(function (node) {
+				var part = node.getAttribute("data-closure").split("-");
+				node.textContent = inWords(CLOSURE[part[0]], part[1] !== "short");
+			});
+			document.querySelectorAll("[data-closure-only]").forEach(function (node) {
+				node.hidden = false;
+			});
+		}
+
+		// Seasonal greetings are in the HTML with the `hidden` attribute and
+		// show between data-show-from and data-show-until (inclusive, visitor's
+		// local date): MM-DD for every year, or YYYY-MM-DD for one year only.
 		document.querySelectorAll("[data-show-from][data-show-until]").forEach(function (node) {
-			if (today >= node.getAttribute("data-show-from") && today <= node.getAttribute("data-show-until")) {
+			var from = node.getAttribute("data-show-from");
+			var until = node.getAttribute("data-show-until");
+			var day = from.length === 5 ? today.slice(5) : today;
+			// A yearly notice can run over New Year, such as 12-24 to 01-03
+			if (from <= until ? day >= from && day <= until : from.length === 5 && (day >= from || day <= until)) {
 				node.hidden = false;
 			}
 		});

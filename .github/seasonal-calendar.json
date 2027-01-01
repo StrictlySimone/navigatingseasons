@@ -168,11 +168,10 @@
       "name": "Christmas closure dates",
       "when": "11-16",
       "remind_days_before": 21,
-      "why": "The Christmas notices on Contact, Services & Fees and Crisis Support switch on by themselves on their data-show-from date, but the dates in them are for one year only.",
+      "why": "The home page greetings come back by themselves every year, but the closing and reopening dates only show once this year's dates are set.",
       "tasks": [
         "Confirm this year's Christmas and New Year closure dates with Fran",
-        "Update the wording and the data-show-from / data-show-until dates on contact.html, services-and-fees.html and crisis-support.html",
-        "Update the two home page greetings in index.html (festive season, and the New Year welcome): dates, year and the date sessions restart",
+        "Set the two CLOSURE dates in assets/site.js. They fill in the home, contact, services-and-fees and crisis-support pages",
         "Update the Christmas line in llms.txt",
         "Re-check the Crisis Support holiday note against each helpline's Christmas opening hours"
       ]

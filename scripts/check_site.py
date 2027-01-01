@@ -172,8 +172,10 @@ def main():
                 errors.append(f"{page} isn't linked from articles.html. Add a card for it.")
 
         for start, end in re.findall(r'data-show-from="([^"]*)"\s+data-show-until="([^"]*)"', html):
+            if re.fullmatch(r"\d{2}-\d{2}", start) and re.fullmatch(r"\d{2}-\d{2}", end):
+                continue  # shows every year
             if not (re.fullmatch(r"\d{4}-\d{2}-\d{2}", start) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", end)):
-                errors.append(f"{page}: seasonal notice dates must be YYYY-MM-DD (got {start} / {end}).")
+                errors.append(f"{page}: seasonal notice dates must both be YYYY-MM-DD, or both MM-DD for every year (got {start} / {end}).")
             elif start > end:
                 errors.append(f"{page}: seasonal notice shows from {start} but ends earlier, on {end}.")
             elif end < today:
@@ -181,6 +183,12 @@ def main():
                     f"{page}: a seasonal notice ended on {end} and is now always hidden. "
                     f"Remove it, or update its dates and wording for this year."
                 )
+
+    closure = re.search(r'CLOSURE = \{ last: "(\d{4}-\d{2}-\d{2})", back: "(\d{4}-\d{2}-\d{2})" \}', (ROOT / "assets/site.js").read_text(encoding="utf-8"))
+    if not closure or closure[1] >= closure[2]:
+        errors.append("assets/site.js: the CLOSURE dates must be YYYY-MM-DD, with last before back.")
+    elif today[5:] >= "11-16" and closure[1][:4] < today[:4]:
+        warnings.append("assets/site.js: this year's Christmas closure dates are not set, so visitors can't see them. Ask Fran for them.")
 
     if CUT_SHORT:
         warnings.append(
