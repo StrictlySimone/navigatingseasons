@@ -172,6 +172,7 @@
       "tasks": [
         "Confirm this year's Christmas and New Year closure dates with Fran",
         "Update the wording and the data-show-from / data-show-until dates on contact.html, services-and-fees.html and crisis-support.html",
+        "Update the two home page greetings in index.html (festive season, and the New Year welcome): dates, year and the date sessions restart",
         "Update the Christmas line in llms.txt",
         "Re-check the Crisis Support holiday note against each helpline's Christmas opening hours"
       ]
