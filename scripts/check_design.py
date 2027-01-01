@@ -60,6 +60,11 @@ for mode, named in (("light", light), ("dark", dark)):
         if ratio < least:
             problems.append(f"assets/site.css: --{text} on --{behind} is {ratio:.2f}:1 in {mode} mode. It needs {least}:1 to be readable.")
 
+for name, text in [("assets/site.css", css)] + [(p.name, p.read_text(encoding="utf-8")) for p in sorted(ROOT.glob("*.html"))]:
+    for size, unit in re.findall(r"font-size:\s*([\d.]+)(rem|px)", text):
+        if float(size) * (16 if unit == "rem" else 1) < 16:
+            problems.append(f"{name}: font-size {size}{unit} is too small to read easily. Use 1rem or more.")
+
 home = (ROOT / "index.html").read_text(encoding="utf-8")
 for path in sorted(ROOT.glob("*.html")):
     page, html = path.name, path.read_text(encoding="utf-8")

@@ -28,6 +28,30 @@ then tell her in one or two plain sentences what you did.
 10. **Show Fran before it goes live.** Pushing to `main` publishes the site. Describe the change
     and wait for her yes.
 
+## Design polish: check every time
+
+Simone asked for these on all her websites (1 Jan 2027) and should not have to ask again. Check them whenever a page changes, and say in plain words what changed and where to look.
+
+1. Few alignment lines: things that nearly line up should line up.
+2. Title, description and a sharing picture on every page.
+3. Videos and animations at 24 frames a second or more.
+4. Shades of one colour share the same hue.
+5. Button words on one line where they fit, and evenly split where they don't.
+6. Gradients fade gently, with no visible edge.
+7. Zeros in code have a slash, so they don't look like the letter O.
+8. Overlapping shapes fade as one group.
+9. Highlights stick out past the words, and the words stay in line.
+10. Colours, fonts and sizes come from the site's own set.
+11. The keyboard focus ring is always there, and nothing cuts it off.
+12. Nothing scrolls sideways.
+13. No thin or small text.
+14. Anything urgent says so in words, never by colour alone.
+15. Full-height areas use `svh`, so a phone's address bar doesn't cover them.
+16. Shadows on a colour are tinted with it, never plain black.
+17. Opening quote marks on big text hang in the margin.
+
+Fix what breaks one of these. Don't redesign what already passes. The site's own rules win over this list.
+
 ## Before every commit
 
 Run:

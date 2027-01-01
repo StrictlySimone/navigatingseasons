@@ -38,6 +38,11 @@ supervisor. Some have sight loss. So the site is calm, plain and easy to read be
 
 - **Easy to read with low vision comes first:** text contrast of at least 7:1, 18px for reading, links
   underlined, and nothing lost at 200% text or 400% zoom.
+- **Nothing is smaller than 16px**, including the menu, buttons, form boxes, tables and footer.
+- **Header on wide screens:** the logo, Contact and the light or dark button on the first row, and every
+  page link on the second. They don't all fit on one row at a readable size.
+- **Highlights stick out.** When something has a coloured background to show where you are, the
+  background goes past the words, and the words stay in line with the ones above and below.
 - **Lists of facts** (qualifications, reasons to come to counselling) have a line above each one, with no
   boxes or dots (`.list-grid`).
 
